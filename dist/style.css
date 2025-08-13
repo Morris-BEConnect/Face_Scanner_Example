@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+}
+
+.navbar {
+ background-color:#ff0000;
+ background-size: 100%;
+ padding: 30px;
+ margin:45px;
+ color:#fff;
+}
+
+.wrapper {
+  margin: auto;
+  max-width: 1000px;
+  display: flex;
+}
+
+.content {
+  margin: auto;
+}
+
+.scanner-cam {
+  border: 5px solid red;
+  width: 640px;
+  height: 480px;
+}
+
+.scanner-cam--scanned {
+  border-color: green;
+}
+
+ul {
+  height: 100%;
+  display: table-cell;
+  vertical-align: middle;
+  list-style-type: none;
+  text-align: center;
+  background-color: red;
+}
+
+li {
+  display: inline-block;
+  width: 2px; /* fixed width since CSS can't randomize */
+  height: 50px;
+  background-color: red;
+}
+
+.laser {
+      width: 90%;
+    margin: auto;
+    background-color: tomato;
+    height: 1px;
+    position: relative;
+    top: 50%;
+    z-index: 2;
+    box-shadow: 0 0 4px red;
+    animation: scanning 1s infinite;
+}
+}
+
+.diode {
+  animation: beam 0.01s infinite;
+}
+
+@keyframes beam {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes scanning {
+  50% {
+    transform: translateY(300px);
+  }
+}
